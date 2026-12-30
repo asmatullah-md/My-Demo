@@ -39,7 +39,6 @@ I enjoy developing web applications, solving complex problems, and working on ma
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 **Databases & Tools**<br>
-**Databases & Tools**<br>
 ![Skills](https://skillicons.dev/icons?i=mysql,git,github,vscode)
 <a href="https://jupyter.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter Notebook" width="48" height="48"></a>
 
