@@ -7,9 +7,9 @@
 Information Technology undergraduate building practical software and exploring intelligent technologies.
 
 <!-- Replace your-profile, your.email@example.com and yourusername below -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/your-profile)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/md-asmatullah)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asmatullahmd922@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asmatullah-md)
 
 </div>
 
@@ -39,23 +39,21 @@ I enjoy developing web applications, solving complex problems, and working on ma
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 **Databases & Tools**<br>
-![Skills](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+**Databases & Tools**<br>
+![Skills](https://skillicons.dev/icons?i=mysql,git,github,vscode)
+<a href="https://jupyter.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter Notebook" width="48" height="48"></a>
 
 ## 💼 Featured Projects
 
 | Project | Description | Focus |
 |---|---|---|
-| 🧠 **NeuroScan AI** | Brain tumor detection from MRI images using deep learning (team project, in progress) | Deep Learning, Image Classification |
 | 🧾 **Invoicing System** | Full-stack application to manage invoices, customers, products and business operations | Full-Stack Development |
-| 🌾 **Smart Crop Recommendation** | Recommends crops from agricultural and environmental parameters | Machine Learning |
 
 ## 📚 Currently Learning
 
 - Data Structures & Algorithms using C++
 - Advanced Machine Learning and Deep Learning
 - Full-Stack Web Development
-- Model Evaluation and Explainable AI
 
 ---
 
